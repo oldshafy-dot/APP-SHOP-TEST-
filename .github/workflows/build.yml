@@ -5,7 +5,9 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - "NewMenuSource/**"
+      - "client/**"
+      - "runtime-test/**"
+      - "toolchain/**"
       - ".github/workflows/build.yml"
 
 permissions:
@@ -34,13 +36,14 @@ jobs:
         run: |
           $required = @(
             "client/vault-build.cjs",
-            "NewMenuSource/client/package.cjs",
-            "NewMenuSource/client/protect.cjs",
-            "NewMenuSource/client/layout.cjs",
-            "NewMenuSource/client/compatibility-baseline-r1423.json",
-            "NewMenuSource/runtime-test/Instruction.cs",
-            "NewMenuSource/toolchain/Source/VSProj/ThirdParty/Mono.Cecil.dll",
-            "NewMenuSource/toolchain/Source/VSProj/Src/Builder/FileVirtualMachineBuilder.cs"
+            "client/package.cjs",
+            "client/protect.cjs",
+            "client/layout.cjs",
+            "client/layout.test.cjs",
+            "client/compatibility.test.cjs",
+            "client/compatibility-baseline-r1423.json",
+            "runtime-test/Instruction.cs",
+            "toolchain/Source/VSProj/Src/Builder/FileVirtualMachineBuilder.cs"
           )
 
           foreach ($file in $required) {
@@ -55,17 +58,12 @@ jobs:
           & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /version
 
       - name: Build NewMenuSource
-        working-directory: NewMenuSource/client
-        run: |
-          node vault-build.cjs "$env:GITHUB_WORKSPACE\NewMenuSource\toolchain"
-
-      - name: Package Menu Patch
-        working-directory: NewMenuSource/client
+        working-directory: client
         run: |
           node package.cjs
 
       - name: Run Layout Tests
-        working-directory: NewMenuSource/client
+        working-directory: client
         run: |
           node layout.test.cjs 2>&1 |
             Tee-Object "$env:GITHUB_WORKSPACE\test-reports\layout-test.txt"
@@ -75,7 +73,7 @@ jobs:
           }
 
       - name: Run Compatibility Tests
-        working-directory: NewMenuSource/client
+        working-directory: client
         run: |
           node compatibility.test.cjs 2>&1 |
             Tee-Object "$env:GITHUB_WORKSPACE\test-reports\compatibility-test.txt"
@@ -96,7 +94,7 @@ jobs:
           }
 
       - name: Run Runtime Tests When Audit Exists
-        working-directory: NewMenuSource/client
+        working-directory: client
         run: |
           $audit = "$env:GITHUB_WORKSPACE\audits\ffvn-compatibility.json"
 
@@ -115,7 +113,7 @@ jobs:
           }
 
       - name: Verify Final Patch
-        working-directory: NewMenuSource/client
+        working-directory: client
         run: |
           $patch = "dist/Assembly-CSharp-patch.bytes"
           $manifest = "dist/manifest.json"
@@ -143,7 +141,7 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force artifacts/NewMenu-Build | Out-Null
 
-          $source = "NewMenuSource/client/dist"
+          $source = "client/dist"
 
           if (Test-Path $source) {
             Copy-Item "$source/*" artifacts/NewMenu-Build/ -Recurse -Force
@@ -154,7 +152,7 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force artifacts/NewMenu-Debug | Out-Null
 
-          $source = "NewMenuSource/client/build"
+          $source = "client/build"
 
           if (Test-Path $source) {
             Copy-Item "$source/*" artifacts/NewMenu-Debug/ -Recurse -Force
