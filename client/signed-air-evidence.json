@@ -1,0 +1,30 @@
+{
+  "binarySha256": "ca84eb7b8e0273f337243f914839104bbce037efb6695c5ed314f992ca903ef8",
+  "target": "TH iOS 1.132.1",
+  "facadeDefaults": [
+    {
+      "method": "GetSkySurfingMaxVSpeed",
+      "rva": "0x5932258",
+      "fallback": -12,
+      "modeSettingField": "0x794"
+    },
+    {
+      "method": "GetSkyDivingMaxVSpeed",
+      "rva": "0x5931e90",
+      "fallback": -15,
+      "modeSettingField": "0x780"
+    },
+    {
+      "method": "GetParachutingMaxVSpeed",
+      "rva": "0x59326d8",
+      "fallback": -8,
+      "modeSettingField": "0x7ac"
+    }
+  ],
+  "attributeCanopyCap": {
+    "rva": "0x648657c",
+    "expression": "GameFacade.GetParachutingMaxVSpeed() + ExtraParachutingMaxVSpeed"
+  },
+  "source": "local ARM64 disassembly",
+  "actualMatchConfiguredValuesMayDiffer": true
+}

@@ -1,0 +1,90 @@
+{
+  "ihax3D": "C:\\Users\\A thuy SG\\Desktop\\New folder (18)\\IHax\\assembly-csharp-patch.PHxuMkNVrVh~2Fpob4TVfuzAJh8Fw~3D",
+  "ihax3DSha256": "fa780106a17e9dce6358f80e71e85f39b6fbdff106125a0edd5f6ebd3aebd3c6",
+  "ihaxBytesSha256": "683dc20968534f582faf7bfceecf4d3bc7eaa144d7f799661355fbf533aeb532",
+  "ihaxHitFlyMethod": 23,
+  "senderInstructions": [
+    256,
+    848
+  ],
+  "reachableEntryBranch": {
+    "instruction": 5647,
+    "target": 256
+  },
+  "hudButtonInstructions": [
+    6253,
+    6256
+  ],
+  "messageType": "message.HPOCOJPALHC",
+  "requestId": 657,
+  "sendOption": 2,
+  "cache": false,
+  "messageFields": {
+    "HMGPJFPFGNN": "local player ID as uint",
+    "GNPBFALIAEL": "flight duration",
+    "ICKJEAHHHLC": "horizontal speed",
+    "FPFNFHNPGOE": "vertical speed",
+    "AEJMGOHJGCG": "packed direction"
+  },
+  "unmarked": {
+    "duration": 1,
+    "horizontal": 25,
+    "vertical": 20,
+    "direction": "runtime camera, Camera.main, local forward fallback"
+  },
+  "marked": {
+    "vertical": 150,
+    "gravity": "abs(native FallingGravity), allowed 5..160, fallback 50",
+    "ballisticTime": "clamp((150+sqrt(max(0,150^2-2*g*dy)))/g,2,15)",
+    "duration": "clamp(ballisticTime,1.8,6)",
+    "horizontal": "distanceXZ/ballisticTime*clamp(2.1+distanceXZ/1000,2.15,2.55)",
+    "direction": "normalized XZ toward map pin"
+  },
+  "gameDump": "C:/Users/A thuy SG/Desktop/iOSViet1/FF-dumper-th_1.132.1/dump.cs",
+  "nativeProof": {
+    "caller": "ClientHitFlyToCenterTrigger.HitFly",
+    "rva": "0x1588CE4",
+    "message657LoadRva": "0x1589090",
+    "sendCallRva": "0x15890A4",
+    "sendTargetRva": "0x5926D78",
+    "playerIdConversionRva": "0x649046C",
+    "directionPackerRva": "0x37155D0"
+  },
+  "vehicleComparison": {
+    "event": "RUDP_S2C_Sync_HitFlyByVehicle",
+    "id": 925,
+    "usedByIhaxHitFlySender": false
+  },
+  "chat": {
+    "model": "COW.UIModelInGameChat",
+    "getters": [
+      "GetAllMessageList",
+      "GetAllTeamChatMessageList"
+    ],
+    "record": "COW.ClientInGameChatMessage",
+    "fields": [
+      "PlayerID",
+      "MessageContent"
+    ],
+    "commands": [
+      "/mizze on esp",
+      "/mizze off esp"
+    ],
+    "onlyLocalSender": true,
+    "onlyEspMasterChanges": true,
+    "historyNotReplayed": true
+  },
+  "validation": {
+    "hitFlyVmChecks": 32,
+    "chatVmChecks": 20,
+    "retainedVmModesPassed": 24,
+    "verifiedNativeAndManagedDeclarations": 293,
+    "noAdditionalEagerGameUnityBindings": true,
+    "physicalIphoneVerified": false,
+    "serverAcceptanceVerified": false
+  },
+  "backups": [
+    "C:\\Users\\A thuy SG\\Desktop\\New folder (18)\\backups\\Mizze-before-IHax-HitFly-R14.37-20261028-134253.zip",
+    "C:\\Users\\A thuy SG\\Desktop\\New folder (18)\\backups\\Mizze-before-chat-ESP-commands-20261028-135320.zip"
+  ]
+}

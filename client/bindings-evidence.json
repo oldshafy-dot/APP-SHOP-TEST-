@@ -1,0 +1,3141 @@
+[
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetGenericArguments",
+    "parameters": [],
+    "declaration": "public virtual Type[] GetGenericArguments() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToInt32",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static int ToInt32(object value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": "AddComponent",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public Component AddComponent(Type componentType) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mathf",
+    "method": "Sin",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Sin(float f) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_RootTransform",
+    "parameters": [],
+    "declaration": "public Transform get_RootTransform() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.Event",
+    "method": "get_mousePosition",
+    "parameters": [],
+    "declaration": "public Vector2 get_mousePosition() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_FootBoneRight",
+    "parameters": [],
+    "declaration": "public Transform get_FootBoneRight() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "get_skin",
+    "parameters": [],
+    "declaration": "public static GUISkin get_skin() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IDictionary",
+    "method": "get_Values",
+    "parameters": [],
+    "declaration": "public abstract ICollection get_Values() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.IO.Path",
+    "method": "Combine",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Combine(string path1, string path2) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "GetSkyDivingMaxHSpeed",
+    "parameters": [],
+    "declaration": "public float GetSkyDivingMaxHSpeed() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodBase",
+    "method": "Invoke",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public object Invoke(object obj, object[] parameters) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "get_Chars",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public char get_Chars(int index) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "set_color",
+    "parameters": [
+      "UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void set_color(Color value) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": "get_normal",
+    "parameters": [],
+    "declaration": "public GUIStyleState get_normal() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.TouchScreenKeyboard",
+    "method": "Open",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.TouchScreenKeyboardType, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static TouchScreenKeyboard Open(string text, TouchScreenKeyboardType keyboardType, bool autocorrection, bool multiline, bool secure, bool alert, string textPlaceholder, int characterLimit) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "get_Length",
+    "parameters": [],
+    "declaration": "public int get_Length() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Graphics",
+    "method": "DrawMeshNow",
+    "parameters": [
+      "UnityEngine.Mesh, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Matrix4x4, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void DrawMeshNow(Mesh mesh, Matrix4x4 matrix) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "op_Inequality",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Inequality(string a, string b) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "GetHeadTF",
+    "parameters": [],
+    "declaration": "public virtual Transform GetHeadTF() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "GetChestPos",
+    "parameters": [
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public Vector3 GetChestPos(bool AJDMBFNDMJO) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Delegate",
+    "method": "Combine",
+    "parameters": [
+      "System.Delegate, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Delegate, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Delegate Combine(Delegate a, Delegate b) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "GetValue",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract object GetValue(object obj) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Trim",
+    "parameters": [],
+    "declaration": "public string Trim() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "GetSkySurfingMaxHSpeed",
+    "parameters": [],
+    "declaration": "public float GetSkySurfingMaxHSpeed() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "Parse",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static JSONNode Parse(string aJSON) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Object",
+    "method": "op_Inequality",
+    "parameters": [
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static bool op_Inequality(object x, object y) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "set_ExtraSkySurfingMaxHSpeed",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void set_ExtraSkySurfingMaxHSpeed(float BOKHFCBMCAB) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_LegBoneRight",
+    "parameters": [],
+    "declaration": "public Transform get_LegBoneRight() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.UInt32",
+    "method": "ToString",
+    "parameters": [],
+    "declaration": "public override string ToString() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Shader",
+    "method": "Find",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Shader Find(string name) { }"
+  },
+  {
+    "assembly": "UnityEngine.TextRenderingModule",
+    "owner": "UnityEngine.Font",
+    "method": "CreateDynamicFontFromOSFont",
+    "parameters": [
+      "System.String[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Font CreateDynamicFontFromOSFont(string[] fontnames, int size) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "op_Inequality",
+    "parameters": [
+      "System.Reflection.PropertyInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.PropertyInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Inequality(PropertyInfo left, PropertyInfo right) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Single",
+    "method": "ToString",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string ToString(string format) { }"
+  },
+  {
+    "assembly": "UnityEngine.ImageConversionModule",
+    "owner": "UnityEngine.ImageConversion",
+    "method": "LoadImage",
+    "parameters": [
+      "UnityEngine.Texture2D, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool LoadImage(Texture2D tex, byte[] data, bool markNonReadable) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_LegBoneLeft",
+    "parameters": [],
+    "declaration": "public Transform get_LegBoneLeft() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "SetUVs",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.Vector2[], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetUVs(int channel, Vector2[] uvs, int start, int length) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Text.Encoding",
+    "method": "GetBytes",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual byte[] GetBytes(string s) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "get_IsInitOnly",
+    "parameters": [],
+    "declaration": "public bool get_IsInitOnly() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.Event",
+    "method": "Use",
+    "parameters": [],
+    "declaration": "public void Use() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": ".ctor",
+    "parameters": [
+      "System.Collections.Generic.IEnumerable`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(IEnumerable<T> collection) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "Label",
+    "parameters": [
+      "UnityEngine.Rect, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.GUIStyle, UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void Label(Rect position, string text, GUIStyle style) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "GCommon.SingletonModule`1[[GCommon.UIModelManager, Assembly-CSharp, Version=0.86.0.518, Culture=neutral, PublicKeyToken=null]]",
+    "method": "get_instance",
+    "parameters": [],
+    "declaration": "public static T get_instance() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "set_matrix",
+    "parameters": [
+      "UnityEngine.Matrix4x4, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void set_matrix(Matrix4x4 value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.ParameterInfo",
+    "method": "get_ParameterType",
+    "parameters": [],
+    "declaration": "public virtual Type get_ParameterType() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Texture2D",
+    "method": "get_whiteTexture",
+    "parameters": [],
+    "declaration": "public static Texture2D get_whiteTexture() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Delegate",
+    "method": "Remove",
+    "parameters": [
+      "System.Delegate, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Delegate, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Delegate Remove(Delegate source, Delegate value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_IsValueType",
+    "parameters": [],
+    "declaration": "public bool get_IsValueType() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "op_Inequality",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Inequality(Type left, Type right) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "DrawTexture",
+    "parameters": [
+      "UnityEngine.Rect, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Texture, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.ScaleMode, UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void DrawTexture(Rect position, Texture image, ScaleMode scaleMode, bool alphaBlend, float imageAspect, Color color, float borderWidth, float borderRadius) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Time",
+    "method": "get_unscaledDeltaTime",
+    "parameters": [],
+    "declaration": "public static float get_unscaledDeltaTime() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.ArrayList",
+    "method": ".ctor",
+    "parameters": [
+      "System.Collections.ICollection, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(ICollection c) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "Clone",
+    "parameters": [],
+    "declaration": "public object Clone() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Object",
+    "method": "Destroy",
+    "parameters": [
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void Destroy(object obj) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IEnumerator",
+    "method": "MoveNext",
+    "parameters": [],
+    "declaration": "public abstract bool MoveNext() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "GetValue",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public object GetValue(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Delegate",
+    "method": "CreateDelegate",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.MethodInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Delegate CreateDelegate(Type type, object firstArgument, MethodInfo method) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_IsObject",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsObject() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IList",
+    "method": "Contains",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract bool Contains(object value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "get_ExtraParachutingMaxVSpeed",
+    "parameters": [],
+    "declaration": "public float get_ExtraParachutingMaxVSpeed() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_IsDieing",
+    "parameters": [],
+    "declaration": "public bool get_IsDieing() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.Event",
+    "method": "get_type",
+    "parameters": [],
+    "declaration": "public EventType get_type() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Material",
+    "method": ".ctor",
+    "parameters": [
+      "UnityEngine.Shader, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void .ctor(Shader shader) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.PlayerPrefs",
+    "method": "GetString",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string GetString(string key, string defaultValue) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Threading.Thread",
+    "method": "get_ManagedThreadId",
+    "parameters": [],
+    "declaration": "public int get_ManagedThreadId() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": "SetDefaultFont",
+    "parameters": [
+      "UnityEngine.Font, UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "internal static void SetDefaultFont(Font font) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "UnityEngine.PhysicsModule",
+    "owner": "UnityEngine.Collider",
+    "method": "get_enabled",
+    "parameters": [],
+    "declaration": "public bool get_enabled() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Security.Cryptography.HashAlgorithm",
+    "method": "ComputeHash",
+    "parameters": [
+      "System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public byte[] ComputeHash(byte[] buffer) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToSingle",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float ToSingle(object value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.MissingMethodException",
+    "method": ".ctor",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(string message) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Activator",
+    "method": "CreateInstance",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static object CreateInstance(Type type) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Max",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static int Max(int val1, int val2) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Component",
+    "method": "get_gameObject",
+    "parameters": [],
+    "declaration": "public GameObject get_gameObject() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_Value",
+    "parameters": [],
+    "declaration": "public virtual string get_Value() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.IO.Directory",
+    "method": "Delete",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void Delete(string path, bool recursive) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_FootBoneLeft",
+    "parameters": [],
+    "declaration": "public Transform get_FootBoneLeft() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetMethod",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public MethodInfo GetMethod(string name) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "method": "Distance",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static float Distance(Vector3 a, Vector3 b) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodBase",
+    "method": "get_IsStatic",
+    "parameters": [],
+    "declaration": "public bool get_IsStatic() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Camera",
+    "method": "get_fieldOfView",
+    "parameters": [],
+    "declaration": "public float get_fieldOfView() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_Item",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual JSONNode get_Item(string aKey) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.ArrayList",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.ICollection",
+    "method": "get_Count",
+    "parameters": [],
+    "declaration": "public abstract int get_Count() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetField",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.BindingFlags, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract FieldInfo GetField(string name, BindingFlags bindingAttr) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetConstructors",
+    "parameters": [],
+    "declaration": "public ConstructorInfo[] GetConstructors() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToInt32",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static int ToInt32(string value, int fromBase) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GL",
+    "method": "PushMatrix",
+    "parameters": [],
+    "declaration": "public static void PushMatrix() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": "set_alignment",
+    "parameters": [
+      "UnityEngine.TextAnchor, UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void set_alignment(TextAnchor value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "method": ".ctor",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(float x, float y, float z) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_IsBoolean",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsBoolean() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_CurHP",
+    "parameters": [],
+    "declaration": "public int get_CurHP() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "GCommon.UIModelManager",
+    "method": "GetModel",
+    "parameters": [],
+    "declaration": "public T GetModel() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetMethod",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Type[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public MethodInfo GetMethod(string name, Type[] types) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "GetValue",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual object GetValue(object obj, object[] index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Single",
+    "method": "ToString",
+    "parameters": [],
+    "declaration": "public override string ToString() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_HandBoneLeft",
+    "parameters": [],
+    "declaration": "public Transform get_HandBoneLeft() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Random",
+    "method": "Next",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual int Next(int maxValue) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "method": "op_Subtraction",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static Vector3 op_Subtraction(Vector3 a, Vector3 b) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetMethods",
+    "parameters": [
+      "System.Reflection.BindingFlags, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract MethodInfo[] GetMethods(BindingFlags bindingAttr) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUISkin",
+    "method": "get_font",
+    "parameters": [],
+    "declaration": "public Font get_font() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "op_Equality",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(Type left, Type right) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_HandBoneRight",
+    "parameters": [],
+    "declaration": "public Transform get_HandBoneRight() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Threading.Thread",
+    "method": "get_CurrentThread",
+    "parameters": [],
+    "declaration": "public static Thread get_CurrentThread() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Transform",
+    "method": "IsChildOf",
+    "parameters": [
+      "UnityEngine.Transform, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public bool IsChildOf(Transform parent) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": "set_fontSize",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void set_fontSize(int value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "op_Equality",
+    "parameters": [
+      "System.Reflection.PropertyInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.PropertyInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(PropertyInfo left, PropertyInfo right) { }"
+  },
+  {
+    "assembly": "UnityEngine.InputLegacyModule",
+    "owner": "UnityEngine.Touch",
+    "method": "get_position",
+    "parameters": [],
+    "declaration": "public Vector2 get_position() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GameFacade",
+    "method": "GetLocalPlayerOrObServer",
+    "parameters": [],
+    "declaration": "public static Player GetLocalPlayerOrObServer() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.PlayerPrefs",
+    "method": "SetString",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void SetString(string key, string value) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "DrawTexture",
+    "parameters": [
+      "UnityEngine.Rect, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Texture, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void DrawTexture(Rect position, Texture image) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "GCommon.SingletonModule`1[[GCommon.UIModelManager, Assembly-CSharp, Version=0.86.0.518, Culture=neutral, PublicKeyToken=null]]",
+    "method": "get_instance",
+    "parameters": [],
+    "declaration": "public static T get_instance() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Split",
+    "parameters": [
+      "System.Char[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string[] Split(char[] separator) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "GetParachutingMaxVSpeed",
+    "parameters": [],
+    "declaration": "public float GetParachutingMaxVSpeed() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_IsNumber",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsNumber() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodInfo",
+    "method": "op_Inequality",
+    "parameters": [
+      "System.Reflection.MethodInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.MethodInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Inequality(MethodInfo left, MethodInfo right) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.TypeLoadException",
+    "method": ".ctor",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(string message) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": "get_activeInHierarchy",
+    "parameters": [],
+    "declaration": "public bool get_activeInHierarchy() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "get_color",
+    "parameters": [],
+    "declaration": "public static Color get_color() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": "set_wordWrap",
+    "parameters": [
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void set_wordWrap(bool value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "Copy",
+    "parameters": [
+      "System.Array, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Array, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void Copy(Array sourceArray, Array destinationArray, int length) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "IsFiring",
+    "parameters": [],
+    "declaration": "public bool IsFiring() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_FullName",
+    "parameters": [],
+    "declaration": "public abstract string get_FullName() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "get_CanRead",
+    "parameters": [],
+    "declaration": "public abstract bool get_CanRead() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_ArmBoneRight",
+    "parameters": [],
+    "declaration": "public Transform get_ArmBoneRight() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Transform",
+    "method": "get_rotation",
+    "parameters": [],
+    "declaration": "public Quaternion get_rotation() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector2",
+    "method": ".ctor",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(float x, float y) { }"
+  },
+  {
+    "assembly": "UnityEngine.InputLegacyModule",
+    "owner": "UnityEngine.Input",
+    "method": "get_touchCount",
+    "parameters": [],
+    "declaration": "public static int get_touchCount() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "CreateInstance",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Array CreateInstance(Type elementType, int length) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.Assembly",
+    "method": "GetType",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual Type GetType(string name) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "get_Count",
+    "parameters": [],
+    "declaration": "public virtual int get_Count() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "op_Inequality",
+    "parameters": [
+      "System.Reflection.FieldInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.FieldInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Inequality(FieldInfo left, FieldInfo right) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Exp",
+    "parameters": [
+      "System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static double Exp(double d) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "GCommon.SingletonModule`1[[GCommon.UIModelManager, Assembly-CSharp, Version=0.86.0.518, Culture=neutral, PublicKeyToken=null]]",
+    "method": "get_instance",
+    "parameters": [],
+    "declaration": "public static T get_instance() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToUInt32",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static uint ToUInt32(object value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": ".ctor",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(string name) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "get_CanWrite",
+    "parameters": [],
+    "declaration": "public abstract bool get_CanWrite() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Application",
+    "method": "get_persistentDataPath",
+    "parameters": [],
+    "declaration": "public static string get_persistentDataPath() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "get_Length",
+    "parameters": [],
+    "declaration": "public int get_Length() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.InvalidOperationException",
+    "method": ".ctor",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(string message) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.TouchScreenKeyboard",
+    "method": "get_text",
+    "parameters": [],
+    "declaration": "public string get_text() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodInfo",
+    "method": "get_ReturnType",
+    "parameters": [],
+    "declaration": "public virtual Type get_ReturnType() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIUtility",
+    "method": "set_hotControl",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void set_hotControl(int value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_NeckBone",
+    "parameters": [],
+    "declaration": "public Transform get_NeckBone() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyleState",
+    "method": "set_textColor",
+    "parameters": [
+      "UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void set_textColor(Color value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IList",
+    "method": "RemoveAt",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract void RemoveAt(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_IsEnum",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsEnum() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Matrix4x4",
+    "method": "TRS",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Quaternion, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static Matrix4x4 TRS(Vector3 pos, Quaternion q, Vector3 s) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetProperty",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public PropertyInfo GetProperty(string name) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "op_Equality",
+    "parameters": [
+      "System.Reflection.FieldInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.FieldInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(FieldInfo left, FieldInfo right) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Time",
+    "method": "get_realtimeSinceStartup",
+    "parameters": [],
+    "declaration": "public static float get_realtimeSinceStartup() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Char",
+    "method": "IsControl",
+    "parameters": [
+      "System.Char, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool IsControl(char c) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.ArrayList",
+    "method": "GetEnumerator",
+    "parameters": [],
+    "declaration": "public virtual IEnumerator GetEnumerator() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Random",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_IsString",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsString() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Equals",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.StringComparison, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool Equals(string a, string b, StringComparison comparisonType) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_AimStartPostion",
+    "parameters": [],
+    "declaration": "public Vector3 get_AimStartPostion() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Text.Encoding",
+    "method": "GetString",
+    "parameters": [
+      "System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual string GetString(byte[] bytes) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "get_matrix",
+    "parameters": [],
+    "declaration": "public static Matrix4x4 get_matrix() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Char",
+    "method": "IsHighSurrogate",
+    "parameters": [
+      "System.Char, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool IsHighSurrogate(char c) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Action`1[[System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": ".ctor",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.IntPtr, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(object object, IntPtr method) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Sqrt",
+    "parameters": [
+      "System.Double, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static double Sqrt(double d) { }"
+  },
+  {
+    "assembly": "UnityEngine.InputLegacyModule",
+    "owner": "UnityEngine.Input",
+    "method": "GetTouch",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Touch GetTouch(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.GC",
+    "method": "GetTotalMemory",
+    "parameters": [
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static long GetTotalMemory(bool forceFullCollection) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.SystemInfo",
+    "method": "get_deviceUniqueIdentifier",
+    "parameters": [],
+    "declaration": "public static string get_deviceUniqueIdentifier() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Int32",
+    "method": "ToString",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string ToString(string format) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Array",
+    "method": "Clear",
+    "parameters": [
+      "System.Array, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void Clear(Array array, int index, int length) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GL",
+    "method": "LoadPixelMatrix",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void LoadPixelMatrix(float left, float right, float bottom, float top) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Delegate",
+    "method": "get_Method",
+    "parameters": [],
+    "declaration": "public MethodInfo get_Method() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetType",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Type GetType(string typeName, bool throwOnError) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IList",
+    "method": "Add",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract int Add(object value) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.Event",
+    "method": "get_current",
+    "parameters": [],
+    "declaration": "public static Event get_current() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_HeadCollider",
+    "parameters": [],
+    "declaration": "public virtual Collider get_HeadCollider() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.ConstructorInfo",
+    "method": "op_Equality",
+    "parameters": [
+      "System.Reflection.ConstructorInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.ConstructorInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(ConstructorInfo left, ConstructorInfo right) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_Attributes",
+    "parameters": [],
+    "declaration": "public PlayerAttributes get_Attributes() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": "Find",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static GameObject Find(string name) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "get_Keys",
+    "parameters": [],
+    "declaration": "public virtual ICollection get_Keys() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "SetAimRotation",
+    "parameters": [
+      "UnityEngine.Quaternion, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetAimRotation(Quaternion FMLGGLAFNEC, bool KDCHOPMDKKE) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_IsByRef",
+    "parameters": [],
+    "declaration": "public bool get_IsByRef() { }"
+  },
+  {
+    "assembly": "UnityEngine.InputLegacyModule",
+    "owner": "UnityEngine.Touch",
+    "method": "get_fingerId",
+    "parameters": [],
+    "declaration": "public int get_fingerId() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetField",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public FieldInfo GetField(string name) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "ToArray",
+    "parameters": [],
+    "declaration": "public T[] ToArray() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.IDisposable",
+    "method": "Dispose",
+    "parameters": [],
+    "declaration": "public abstract void Dispose() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Guid",
+    "method": "ToString",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string ToString(string format) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "get_ExtraSkyDivingMaxHSpeed",
+    "parameters": [],
+    "declaration": "public float get_ExtraSkyDivingMaxHSpeed() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Replace",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string Replace(string oldValue, string newValue) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Screen",
+    "method": "get_width",
+    "parameters": [],
+    "declaration": "public static int get_width() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Contains",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Contains",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool Contains(string value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.IO.File",
+    "method": "Delete",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static void Delete(string path) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetMethod",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.BindingFlags, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public MethodInfo GetMethod(string name, BindingFlags bindingAttr) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "ContainsKey",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual bool ContainsKey(object key) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Matrix4x4",
+    "method": "get_identity",
+    "parameters": [],
+    "declaration": "public static Matrix4x4 get_identity() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "method": "LookRotation",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static Quaternion LookRotation(Vector3 forward) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "IsNullOrEmpty",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool IsNullOrEmpty(string value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_AsInt",
+    "parameters": [],
+    "declaration": "public virtual int get_AsInt() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "EndsWith",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool EndsWith(string value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "SetColors",
+    "parameters": [
+      "UnityEngine.Color[], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetColors(Color[] inColors, int start, int length) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mathf",
+    "method": "Atan2",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Atan2(float y, float x) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Texture2D",
+    "method": ".ctor",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.TextureFormat, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(int width, int height, TextureFormat textureFormat, bool mipChain) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Object",
+    "method": "DontDestroyOnLoad",
+    "parameters": [
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void DontDestroyOnLoad(object target) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "GetEnumerator",
+    "parameters": [],
+    "declaration": "public virtual IDictionaryEnumerator GetEnumerator() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "get_contentColor",
+    "parameters": [],
+    "declaration": "public static Color get_contentColor() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_BaseType",
+    "parameters": [],
+    "declaration": "public abstract Type get_BaseType() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.TouchScreenKeyboard",
+    "method": "get_status",
+    "parameters": [],
+    "declaration": "public Status get_status() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "set_Item",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual void set_Item(object key, object value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToUInt64",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static ulong ToUInt64(object value) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUI",
+    "method": "set_contentColor",
+    "parameters": [
+      "UnityEngine.Color, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static void set_contentColor(Color value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_MaxHP",
+    "parameters": [],
+    "declaration": "public int get_MaxHP() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Int32",
+    "method": "ToString",
+    "parameters": [],
+    "declaration": "public override string ToString() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "get_PropertyType",
+    "parameters": [],
+    "declaration": "public abstract Type get_PropertyType() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Security.Cryptography.SHA256",
+    "method": "Create",
+    "parameters": [],
+    "declaration": "public static SHA256 Create() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": "GetComponent",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public Component GetComponent(Type type) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Delegate",
+    "method": "get_Target",
+    "parameters": [],
+    "declaration": "public object get_Target() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GameFacade",
+    "method": "IsBattleRoyale",
+    "parameters": [],
+    "declaration": "public static bool IsBattleRoyale() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(string str0, string str1) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIUtility",
+    "method": "GetControlID",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.FocusType, UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static int GetControlID(int hint, FocusType focus) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "method": "Normalize",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static Vector3 Normalize(Vector3 value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Substring",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public string Substring(int startIndex, int length) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Material",
+    "method": "SetInt",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetInt(string name, int value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Transform",
+    "method": "get_position",
+    "parameters": [],
+    "declaration": "public Vector3 get_position() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(object arg0, object arg1, object arg2) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Object",
+    "method": "Equals",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool Equals(object objA, object objB) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetElementType",
+    "parameters": [],
+    "declaration": "public abstract Type GetElementType() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.String[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(string[] values) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.DictionaryEntry",
+    "method": "get_Value",
+    "parameters": [],
+    "declaration": "public object get_Value() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetConstructor",
+    "parameters": [
+      "System.Type[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public ConstructorInfo GetConstructor(Type[] types) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIStyle",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Rect",
+    "method": "Contains",
+    "parameters": [
+      "UnityEngine.Vector2, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public bool Contains(Vector2 point) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "get_Item",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual object get_Item(object key) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "IsLocalTeammate",
+    "parameters": [
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual bool IsLocalTeammate(bool KOFPEGGJNDA) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "get_ExtraSkySurfingMaxHSpeed",
+    "parameters": [],
+    "declaration": "public float get_ExtraSkySurfingMaxHSpeed() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Object",
+    "method": "ReferenceEquals",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool ReferenceEquals(object objA, object objB) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetMethod",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.BindingFlags, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.Binder, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Type[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.ParameterModifier[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public MethodInfo GetMethod(string name, BindingFlags bindingAttr, Binder binder, Type[] types, ParameterModifier[] modifiers) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "Remove",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual void Remove(object key) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Min",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static int Min(int val1, int val2) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(string str0, string str1, string str2, string str3) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Max",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Max(float val1, float val2) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IList",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public abstract object get_Item(int index) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Camera",
+    "method": "WorldToScreenPoint",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public Vector3 WorldToScreenPoint(Vector3 position) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.Object[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(object[] args) { }"
+  },
+  {
+    "assembly": "UnityEngine.InputLegacyModule",
+    "owner": "UnityEngine.Touch",
+    "method": "get_phase",
+    "parameters": [],
+    "declaration": "public TouchPhase get_phase() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToInt32",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static int ToInt32(string value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "op_Equality",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(string a, string b) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GameFacade",
+    "method": "CurrentMatch",
+    "parameters": [],
+    "declaration": "public static HGLGCJPLLHH CurrentMatch() { }"
+  },
+  {
+    "assembly": "UnityEngine.PhysicsModule",
+    "owner": "UnityEngine.Collider",
+    "method": "get_bounds",
+    "parameters": [],
+    "declaration": "public Bounds get_bounds() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "MakeArrayType",
+    "parameters": [],
+    "declaration": "public virtual Type MakeArrayType() { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.Event",
+    "method": "set_type",
+    "parameters": [
+      "UnityEngine.EventType, UnityEngine.IMGUIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void set_type(EventType value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Texture",
+    "method": "set_wrapMode",
+    "parameters": [
+      "UnityEngine.TextureWrapMode, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void set_wrapMode(TextureWrapMode value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "set_ExtraSkyDivingMaxHSpeed",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void set_ExtraSkyDivingMaxHSpeed(float BOKHFCBMCAB) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.HGLGCJPLLHH",
+    "method": "ICECFHAFBJC",
+    "parameters": [],
+    "declaration": "public List<Player> ICECFHAFBJC() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_IsSkySurfing",
+    "parameters": [],
+    "declaration": "public bool get_IsSkySurfing() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Material",
+    "method": "SetPass",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool SetPass(int pass) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Abs",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Abs(float value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Object",
+    "method": "Equals",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual bool Equals(object obj) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "get_Assembly",
+    "parameters": [],
+    "declaration": "public abstract Assembly get_Assembly() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "method": "op_Addition",
+    "parameters": [
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static Vector3 op_Addition(Vector3 a, Vector3 b) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Enum",
+    "method": "ToObject",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static object ToObject(Type enumType, int value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Equals",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool Equals(string a, string b) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "ToLowerInvariant",
+    "parameters": [],
+    "declaration": "public string ToLowerInvariant() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.PropertyInfo",
+    "method": "SetValue",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual void SetValue(object obj, object value, object[] index) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IEnumerator",
+    "method": "get_Current",
+    "parameters": [],
+    "declaration": "public abstract object get_Current() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(object arg0, object arg1) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MemberInfo",
+    "method": "get_Name",
+    "parameters": [],
+    "declaration": "public abstract string get_Name() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "GetProperty",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.BindingFlags, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public PropertyInfo GetProperty(string name, BindingFlags bindingAttr) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": ".ctor",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(int capacity) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.BitConverter",
+    "method": "ToString",
+    "parameters": [
+      "System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string ToString(byte[] value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Clear",
+    "parameters": [],
+    "declaration": "public void Clear() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "IsInStealth",
+    "parameters": [],
+    "declaration": "public bool IsInStealth() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodBase",
+    "method": "GetParameters",
+    "parameters": [],
+    "declaration": "public abstract ParameterInfo[] GetParameters() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "IsLocalPlayer",
+    "parameters": [],
+    "declaration": "public bool IsLocalPlayer() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "SetVertices",
+    "parameters": [
+      "UnityEngine.Vector3[], UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetVertices(Vector3[] inVertices, int start, int length) { }"
+  },
+  {
+    "assembly": "UnityEngine.IMGUIModule",
+    "owner": "UnityEngine.GUIUtility",
+    "method": "get_hotControl",
+    "parameters": [],
+    "declaration": "public static int get_hotControl() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Math",
+    "method": "Min",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Min(float val1, float val2) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "StartsWith",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public bool StartsWith(string value) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_AsDouble",
+    "parameters": [],
+    "declaration": "public virtual double get_AsDouble() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Object",
+    "method": "op_Equality",
+    "parameters": [
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+      "UnityEngine.Object, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public static bool op_Equality(object x, object y) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Material",
+    "method": "SetTexture",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "UnityEngine.Texture, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void SetTexture(string name, Texture value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GL",
+    "method": "PopMatrix",
+    "parameters": [],
+    "declaration": "public static void PopMatrix() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Camera",
+    "method": "get_main",
+    "parameters": [],
+    "declaration": "public static Camera get_main() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Texture",
+    "method": "set_filterMode",
+    "parameters": [
+      "UnityEngine.FilterMode, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null"
+    ],
+    "declaration": "public void set_filterMode(FilterMode value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.PlayerPrefs",
+    "method": "Save",
+    "parameters": [],
+    "declaration": "public static void Save() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "IsInstanceOfType",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual bool IsInstanceOfType(object o) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "SimpleJSON.JSONNode",
+    "method": "get_AsBool",
+    "parameters": [],
+    "declaration": "public virtual bool get_AsBool() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.PlayerAttributes",
+    "method": "set_ExtraParachutingMaxVSpeed",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void set_ExtraParachutingMaxVSpeed(float BOKHFCBMCAB) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "MarkDynamic",
+    "parameters": [],
+    "declaration": "public void MarkDynamic() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": ".ctor",
+    "parameters": [],
+    "declaration": "public void .ctor() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "FromBase64String",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static byte[] FromBase64String(string s) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Text.Encoding",
+    "method": "get_UTF8",
+    "parameters": [],
+    "declaration": "public static Encoding get_UTF8() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_NickName",
+    "parameters": [],
+    "declaration": "public string get_NickName() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.GC",
+    "method": "Collect",
+    "parameters": [],
+    "declaration": "public static void Collect() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.DictionaryEntry",
+    "method": "get_Key",
+    "parameters": [],
+    "declaration": "public object get_Key() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Object",
+    "method": "GetType",
+    "parameters": [],
+    "declaration": "public Type GetType() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodInfo",
+    "method": "op_Equality",
+    "parameters": [
+      "System.Reflection.MethodInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Reflection.MethodInfo, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static bool op_Equality(MethodInfo left, MethodInfo right) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Convert",
+    "method": "ToUInt32",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static uint ToUInt32(string value) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.IEnumerable",
+    "method": "GetEnumerator",
+    "parameters": [],
+    "declaration": "public abstract IEnumerator GetEnumerator() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "ToArray",
+    "parameters": [],
+    "declaration": "public T[] ToArray() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Profiling.Profiler",
+    "method": "GetMonoUsedSizeLong",
+    "parameters": [],
+    "declaration": "public static long GetMonoUsedSizeLong() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "SetValue",
+    "parameters": [
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetValue(object obj, object value) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Object",
+    "method": "get_name",
+    "parameters": [],
+    "declaration": "public string get_name() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "method": "get_ArmBoneLeft",
+    "parameters": [],
+    "declaration": "public Transform get_ArmBoneLeft() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "SetTriangles",
+    "parameters": [
+      "System.Int32[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void SetTriangles(int[] triangles, int trianglesStart, int trianglesLength, int submesh, bool calculateBounds, int baseVertex) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mathf",
+    "method": "Clamp",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Clamp(float value, float min, float max) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.ConstructorInfo",
+    "method": "Invoke",
+    "parameters": [
+      "System.Object[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public object Invoke(object[] parameters) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Component",
+    "method": "get_transform",
+    "parameters": [],
+    "declaration": "public Transform get_transform() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "Add",
+    "parameters": [
+      "System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void Add(T item) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mathf",
+    "method": "Lerp",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Lerp(float a, float b, float t) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Screen",
+    "method": "get_height",
+    "parameters": [],
+    "declaration": "public static int get_height() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Bounds",
+    "method": "get_center",
+    "parameters": [],
+    "declaration": "public Vector3 get_center() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Rect",
+    "method": ".ctor",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(float x, float y, float width, float height) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.String",
+    "method": "Concat",
+    "parameters": [
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static string Concat(string str0, string str1, string str2) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Hashtable",
+    "method": "Clear",
+    "parameters": [],
+    "declaration": "public virtual void Clear() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Count",
+    "parameters": [],
+    "declaration": "public int get_Count() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.MethodBase",
+    "method": "get_IsGenericMethod",
+    "parameters": [],
+    "declaration": "public virtual bool get_IsGenericMethod() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Time",
+    "method": "get_frameCount",
+    "parameters": [],
+    "declaration": "public static int get_frameCount() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Collections.Generic.List`1[[System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089]]",
+    "method": "get_Item",
+    "parameters": [
+      "System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public T get_Item(int index) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mathf",
+    "method": "Sqrt",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static float Sqrt(float f) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Color",
+    "method": ".ctor",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public void .ctor(float r, float g, float b, float a) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Type",
+    "method": "IsAssignableFrom",
+    "parameters": [
+      "System.Type, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public virtual bool IsAssignableFrom(Type c) { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Mesh",
+    "method": "Clear",
+    "parameters": [],
+    "declaration": "public void Clear() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "method": "Euler",
+    "parameters": [
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089",
+      "System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"
+    ],
+    "declaration": "public static Quaternion Euler(float x, float y, float z) { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Guid",
+    "method": "NewGuid",
+    "parameters": [],
+    "declaration": "public static Guid NewGuid() { }"
+  },
+  {
+    "assembly": "mscorlib",
+    "owner": "System.Reflection.FieldInfo",
+    "method": "get_FieldType",
+    "parameters": [],
+    "declaration": "public abstract Type get_FieldType() { }"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.GameObject",
+    "method": "get_transform",
+    "parameters": [],
+    "declaration": "public Transform get_transform() { }"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "LPEFMMIGMNB",
+    "fieldType": "System.Int16",
+    "nativeFieldType": "short",
+    "declaration": "public short LPEFMMIGMNB; // 0x80"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "DBLKHBPJNBJ",
+    "fieldType": "UnityEngine.Vector3",
+    "nativeFieldType": "Vector3",
+    "declaration": "public Vector3 DBLKHBPJNBJ; // 0x4C"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector2",
+    "field": "y",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float y; // 0x14"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "FDLEJHEJIOO",
+    "fieldType": "UnityEngine.Collider",
+    "nativeFieldType": "Collider",
+    "declaration": "public Collider FDLEJHEJIOO; // 0x20"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Color",
+    "field": "r",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float r; // 0x10"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "field": "AHIECPJOJOL",
+    "fieldType": "COW.GamePlay.JNHPMNJDKEN",
+    "nativeFieldType": "JNHPMNJDKEN",
+    "declaration": "private JNHPMNJDKEN AHIECPJOJOL; // 0xE50"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "field": "x",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float x; // 0x10"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "IKPHKDEOIGF",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float IKPHKDEOIGF; // 0x5C"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "FNGPECCEDNC",
+    "fieldType": "UnityEngine.Vector3",
+    "nativeFieldType": "Vector3",
+    "declaration": "public Vector3 FNGPECCEDNC; // 0x34"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "field": "w",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float w; // 0x1C"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "LOGJFDGHMJL",
+    "fieldType": "System.Boolean",
+    "nativeFieldType": "bool",
+    "declaration": "public bool LOGJFDGHMJL; // 0x71"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "IDLCMKAOCBK",
+    "fieldType": "UnityEngine.Vector3",
+    "nativeFieldType": "Vector3",
+    "declaration": "public Vector3 IDLCMKAOCBK; // 0x74"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "field": "z",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float z; // 0x18"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.Player",
+    "field": "IsClientBot",
+    "fieldType": "System.Boolean",
+    "nativeFieldType": "bool",
+    "declaration": "public bool IsClientBot; // 0x4A0"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GameFacade",
+    "field": "m_modelRole",
+    "fieldType": "COW.UIModelRole",
+    "nativeFieldType": "UIModelRole",
+    "declaration": "private static UIModelRole m_modelRole; // 0x350"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector2",
+    "field": "x",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float x; // 0x10"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Quaternion",
+    "field": "y",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float y; // 0x14"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "IPHCIFLEPML",
+    "fieldType": "COW.GamePlay.EPKKBKAKNIP",
+    "nativeFieldType": "EPKKBKAKNIP",
+    "declaration": "public EPKKBKAKNIP IPHCIFLEPML; // 0x64"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Color",
+    "field": "b",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float b; // 0x18"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "AGNKEFKEIKN",
+    "fieldType": "System.Int32",
+    "nativeFieldType": "int",
+    "declaration": "public int AGNKEFKEIKN; // 0x58"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "NHKCHAMMHNI",
+    "fieldType": "System.Boolean",
+    "nativeFieldType": "bool",
+    "declaration": "public bool NHKCHAMMHNI; // 0x70"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "field": "z",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float z; // 0x18"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "GNJEAJLMLOD",
+    "fieldType": "UnityEngine.GameObject",
+    "nativeFieldType": "GameObject",
+    "declaration": "public GameObject GNJEAJLMLOD; // 0x18"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Color",
+    "field": "g",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float g; // 0x14"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "field": "y",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float y; // 0x14"
+  },
+  {
+    "assembly": "UnityEngine.CoreModule",
+    "owner": "UnityEngine.Vector3",
+    "field": "x",
+    "fieldType": "System.Single",
+    "nativeFieldType": "float",
+    "declaration": "public float x; // 0x10"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "IOOEGEGOKKM",
+    "fieldType": "UnityEngine.Vector3",
+    "nativeFieldType": "Vector3",
+    "declaration": "public Vector3 IOOEGEGOKKM; // 0x28"
+  },
+  {
+    "assembly": "Assembly-CSharp",
+    "owner": "COW.GamePlay.JNHPMNJDKEN",
+    "field": "DMHAABEHJFF",
+    "fieldType": "UnityEngine.Vector3",
+    "nativeFieldType": "Vector3",
+    "declaration": "public Vector3 DMHAABEHJFF; // 0x40"
+  }
+]
