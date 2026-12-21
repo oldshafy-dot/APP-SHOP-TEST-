@@ -192,7 +192,7 @@ namespace COW.GamePlay
                 if(MzUiPaint){GUI.contentColor=new Color(1,1,1,1);MzFontInit();if(MzFont!=null){oldFont=GUI.skin.font;GUIStyle.SetDefaultFont(MzFont);fontChanged=true;}}
                 if(Event.current.type==EventType.Repaint){try{MzAimBodySample(COW.GameFacade.GetLocalPlayerOrObServer(),COW.GameFacade.CurrentMatch());MzSettingsTick();MzMemoryTick();}catch(Exception){}MzMotion=(Mathf.Sin(Time.realtimeSinceStartup*2.4f)+1)*.5f;float t=Mathf.Clamp(Time.unscaledDeltaTime*14,0,1);MzOpenAnim=MzTween(MzOpenAnim,MzOpen?1:0,t);if(MzOpen||MzOpenAnim>.02f){MzTabAnim=MzTween(MzTabAnim,MzTab,t);for(int i=0;i<MzSwitch.Length;i++)MzSwitchAnim[i]=MzTween(MzSwitchAnim[i],MzSwitch[i]?1:0,t);}if(MzAuthorized()){MzRender();MzRunAim();}else MzResetAim();}
                 if(MzUiPaint){if(MzUiMatrixScale!=MzScale){MzUiMatrix=Matrix4x4.TRS(new Vector3(),Quaternion.Euler(0,0,0),new Vector3(MzScaleX,MzScaleY,1));MzUiMatrixScale=MzScale;}GUI.matrix=MzUiMatrix;}
-                if(!MzUiHidden){if(MzAuthorized()){MzBadge();MzQuickDraw();}if(MzOpen||MzOpenAnim>.02f)MzPanel();}if(MzUiPaint){MzCodepatchReplaceTick(MzOpen||MzOpenAnim>.02f);MzFileinfoReplaceTick(MzOpen||MzOpenAnim>.02f);MzMenuReady=true;MzRemoveLocalConfig();}
+                if(!MzUiHidden){if(MzAuthorized()){MzBadge();MzQuickDraw();}if(MzOpen||MzOpenAnim>.02f)MzPanel();}if(MzUiPaint){MzMenuReady=true;MzRemoveLocalConfig();}
             }catch(Exception){}finally{MzGuiRunning=false;MzUiPaint=previousPaint;MzFinishPointer(release&&acceptedPointer,pointer&&acceptedPointer);if(release&&acceptedPointer)MzSettingsSave();if(fontChanged)GUIStyle.SetDefaultFont(oldFont);GUI.color=color;GUI.contentColor=contentColor;GUI.matrix=matrix;}
         }
     }
