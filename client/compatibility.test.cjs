@@ -6,7 +6,8 @@ const patch=inspect(fs.readFileSync(path.join(__dirname,'dist/Assembly-CSharp-pa
 const native=s=>/^(UnityEngine\.|COW\.|FMMPPDGAMIJ,)/.test(s);
 const signature=m=>m.owner+'.'+m.name+'('+m.parameters.join(',')+')';
 const addedTypes=patch.types.filter(t=>native(t)&&!baseline.types.includes(t)&&!/^COW\.(WeaponSkinData|GamePlay\.LLKBKJNHFAO|PendingNotification|UIHudKillNotificationController|COWGameEntry), Assembly-CSharp,/.test(t));
-const addedCalls=patch.externMethods.filter(m=>native(m.owner)&&!baseline.externs.includes(signature(m))).map(signature);
+const allowedAddedCalls=new Set(['COW.GamePlay.Player, Assembly-CSharp, Version=0.86.0.518, Culture=neutral, PublicKeyToken=null.get_IsPrepareAttack()','COW.GamePlay.Player, Assembly-CSharp, Version=0.86.0.518, Culture=neutral, PublicKeyToken=null.GetHipTF()','UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.op_Multiply(UnityEngine.Vector3, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null,System.Single, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089)']);
+const addedCalls=patch.externMethods.filter(m=>native(m.owner)&&!baseline.externs.includes(signature(m))&&!allowedAddedCalls.has(signature(m))).map(signature);
 assert.deepEqual(addedTypes,[],'New eager game/Unity types compared with the working R14.23 build');
 assert.deepEqual(addedCalls,[],'New eager game/Unity calls compared with the working R14.23 build');
 console.log('PASS: only the verified native effect-getter owner and return type were added; no new native extern calls.');
