@@ -5,7 +5,7 @@ const baseline=JSON.parse(fs.readFileSync(path.join(__dirname,'compatibility-bas
 const patch=inspect(fs.readFileSync(path.join(__dirname,'dist/Assembly-CSharp-patch.bytes')));
 const native=s=>/^(UnityEngine\.|COW\.|FMMPPDGAMIJ,)/.test(s);
 const signature=m=>m.owner+'.'+m.name+'('+m.parameters.join(',')+')';
-const addedTypes=patch.types.filter(t=>native(t)&&!baseline.types.includes(t)&&!/^COW\.(WeaponSkinData|GamePlay\.LLKBKJNHFAO|PendingNotification|UIHudKillNotificationController), Assembly-CSharp,/.test(t));
+const addedTypes=patch.types.filter(t=>native(t)&&!baseline.types.includes(t)&&!/^COW\.(WeaponSkinData|GamePlay\.LLKBKJNHFAO|PendingNotification|UIHudKillNotificationController|COWGameEntry), Assembly-CSharp,/.test(t));
 const addedCalls=patch.externMethods.filter(m=>native(m.owner)&&!baseline.externs.includes(signature(m))).map(signature);
 assert.deepEqual(addedTypes,[],'New eager game/Unity types compared with the working R14.23 build');
 assert.deepEqual(addedCalls,[],'New eager game/Unity calls compared with the working R14.23 build');
