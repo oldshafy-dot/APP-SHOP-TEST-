@@ -33,7 +33,7 @@ jobs:
       - name: Verify Build Dependencies
         run: |
           $required = @(
-            "NewMenuSource/client/build.cjs",
+            "NewMenuSource/client/vault-build.cjs",
             "NewMenuSource/client/package.cjs",
             "NewMenuSource/client/protect.cjs",
             "NewMenuSource/client/layout.cjs",
@@ -57,7 +57,7 @@ jobs:
       - name: Build NewMenuSource
         working-directory: NewMenuSource/client
         run: |
-          node build.cjs "$env:GITHUB_WORKSPACE\NewMenuSource\toolchain"
+          node vault-build.cjs "$env:GITHUB_WORKSPACE\NewMenuSource\toolchain"
 
       - name: Package Menu Patch
         working-directory: NewMenuSource/client
