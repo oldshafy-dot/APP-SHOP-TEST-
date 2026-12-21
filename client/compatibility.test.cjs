@@ -16,4 +16,4 @@ console.log('PASS: only the verified native effect-getter owner and return type 
 assert.equal(patch.fixes.length,5);
 assert.equal(patch.fixes.filter(f=>f.method.name==='AODNHLEDDMK'&&f.method.owner.startsWith('COW.GamePlay.LLKBKJNHFAO,')&&f.method.parameters.length===0).length,0);
 
-assert.equal(patch.fixes.filter(f=>f.method.name==='AddPendingNotificationToQueue'&&f.method.owner.startsWith('COW.UIHudKillNotificationController,')).length,1);
+assert.equal(patch.fixes.filter(f=>f.method.name==='AddPendingNotificationToQueue'&&f.method.owner.startsWith('COW.UIHudKillNotificationController,')).length,0);
