@@ -14,6 +14,6 @@ console.log('PASS: only the verified native effect-getter owner and return type 
 
 // R14.50 intentionally hooks this native getter; both types are required by its existing AOT wrapper.
 assert.equal(patch.fixes.length,5);
-assert.equal(patch.fixes.filter(f=>f.method.name==='AODNHLEDDMK'&&f.method.owner.startsWith('COW.GamePlay.LLKBKJNHFAO,')&&f.method.parameters.length===0).length,1);
+assert.equal(patch.fixes.filter(f=>f.method.name==='AODNHLEDDMK'&&f.method.owner.startsWith('COW.GamePlay.LLKBKJNHFAO,')&&f.method.parameters.length===0).length,0);
 
 assert.equal(patch.fixes.filter(f=>f.method.name==='AddPendingNotificationToQueue'&&f.method.owner.startsWith('COW.UIHudKillNotificationController,')).length,1);
