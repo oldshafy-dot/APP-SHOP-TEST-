@@ -1,0 +1,188 @@
+
+name: NewMenuSource Build
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "NewMenuSource/**"
+      - ".github/workflows/build.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Compile NewMenuSource
+    runs-on: windows-latest
+
+    defaults:
+      run:
+        shell: pwsh
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: ""
+
+      - name: Verify Build Dependencies
+        run: |
+          $required = @(
+            "NewMenuSource/client/build.cjs",
+            "NewMenuSource/client/package.cjs",
+            "NewMenuSource/client/protect.cjs",
+            "NewMenuSource/client/layout.cjs",
+            "NewMenuSource/client/compatibility-baseline-r1423.json",
+            "NewMenuSource/runtime-test/Instruction.cs",
+            "NewMenuSource/toolchain/Source/VSProj/ThirdParty/Mono.Cecil.dll",
+            "NewMenuSource/toolchain/Source/VSProj/Src/Builder/FileVirtualMachineBuilder.cs"
+          )
+
+          foreach ($file in $required) {
+            if (!(Test-Path $file)) {
+              throw "Missing required dependency: $file"
+            }
+          }
+
+          New-Item -ItemType Directory -Force -Path test-reports | Out-Null
+
+          node --version
+          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /version
+
+      - name: Build NewMenuSource
+        working-directory: NewMenuSource/client
+        run: |
+          node build.cjs "$env:GITHUB_WORKSPACE\NewMenuSource\toolchain"
+
+      - name: Package Menu Patch
+        working-directory: NewMenuSource/client
+        run: |
+          node package.cjs
+
+      - name: Run Layout Tests
+        working-directory: NewMenuSource/client
+        run: |
+          node layout.test.cjs 2>&1 |
+            Tee-Object "$env:GITHUB_WORKSPACE\test-reports\layout-test.txt"
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Layout tests failed"
+          }
+
+      - name: Run Compatibility Tests
+        working-directory: NewMenuSource/client
+        run: |
+          node compatibility.test.cjs 2>&1 |
+            Tee-Object "$env:GITHUB_WORKSPACE\test-reports\compatibility-test.txt"
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Compatibility tests failed"
+          }
+
+      - name: Check Target Audit Availability
+        run: |
+          $audit = "audits/ffvn-compatibility.json"
+
+          if (Test-Path $audit) {
+            "AVAILABLE" | Out-File test-reports/target-audit-status.txt
+          } else {
+            "SKIPPED: Target-game audit file is missing." |
+              Out-File test-reports/target-audit-status.txt
+          }
+
+      - name: Run Runtime Tests When Audit Exists
+        working-directory: NewMenuSource/client
+        run: |
+          $audit = "$env:GITHUB_WORKSPACE\audits\ffvn-compatibility.json"
+
+          if (Test-Path $audit) {
+            $env:HDOAN_TARGET_AUDIT = $audit
+
+            node test.cjs 2>&1 |
+              Tee-Object "$env:GITHUB_WORKSPACE\test-reports\runtime-test.txt"
+
+            if ($LASTEXITCODE -ne 0) {
+              throw "Runtime tests failed"
+            }
+          } else {
+            "SKIPPED: Runtime test requires target-game audit." |
+              Out-File "$env:GITHUB_WORKSPACE\test-reports\runtime-test.txt"
+          }
+
+      - name: Verify Final Patch
+        working-directory: NewMenuSource/client
+        run: |
+          $patch = "dist/Assembly-CSharp-patch.bytes"
+          $manifest = "dist/manifest.json"
+          $checksums = "dist/SHA256SUMS.txt"
+
+          foreach ($file in @($patch, $manifest, $checksums)) {
+            if (!(Test-Path $file)) {
+              throw "Missing build output: $file"
+            }
+          }
+
+          $metadata = Get-Content $manifest -Raw | ConvertFrom-Json
+          $actualHash = (Get-FileHash $patch -Algorithm SHA256).Hash.ToLower()
+          $expectedHash = $metadata.sha256.ToLower()
+
+          if ($actualHash -ne $expectedHash) {
+            throw "Patch SHA256 verification failed"
+          }
+
+          "PASS: Patch SHA256 verified." |
+            Out-File "$env:GITHUB_WORKSPACE\test-reports\patch-verification.txt"
+
+      - name: Prepare Main Build Artifact
+        if: always()
+        run: |
+          New-Item -ItemType Directory -Force artifacts/NewMenu-Build | Out-Null
+
+          $source = "NewMenuSource/client/dist"
+
+          if (Test-Path $source) {
+            Copy-Item "$source/*" artifacts/NewMenu-Build/ -Recurse -Force
+          }
+
+      - name: Prepare Debug Artifact
+        if: always()
+        run: |
+          New-Item -ItemType Directory -Force artifacts/NewMenu-Debug | Out-Null
+
+          $source = "NewMenuSource/client/build"
+
+          if (Test-Path $source) {
+            Copy-Item "$source/*" artifacts/NewMenu-Debug/ -Recurse -Force
+          }
+
+      - name: Upload NewMenu Build
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: NewMenu-Build
+          path: artifacts/NewMenu-Build/
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Upload NewMenu Debug
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: NewMenu-Debug
+          path: artifacts/NewMenu-Debug/
+          if-no-files-found: warn
+          retention-days: 7
+
+      - name: Upload Test Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: NewMenu-Test-Reports
+          path: test-reports/
+          if-no-files-found: warn
+          retention-days: 14
