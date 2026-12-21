@@ -35,6 +35,9 @@ jobs:
       - name: Verify Build Dependencies
         run: |
           $required = @(
+            "client/build.cjs",
+            "client/CompilerHost.cs",
+            "client/BindingFieldTypes.cs",
             "client/vault-build.cjs",
             "client/package.cjs",
             "client/protect.cjs",
@@ -43,7 +46,12 @@ jobs:
             "client/compatibility.test.cjs",
             "client/compatibility-baseline-r1423.json",
             "runtime-test/Instruction.cs",
-            "toolchain/Source/VSProj/Src/Builder/FileVirtualMachineBuilder.cs"
+            "toolchain/Source/VSProj/Src/Builder/FileVirtualMachineBuilder.cs",
+            "toolchain/Source/VSProj/Src/Tools/CodeTranslator.cs",
+            "toolchain/Source/VSProj/Src/Tools/GenerateConfigure.cs",
+            "toolchain/Source/VSProj/ThirdParty/Mono.Cecil.dll",
+            "toolchain/Source/VSProj/ThirdParty/Mono.Cecil.Mdb.dll",
+            "toolchain/Source/VSProj/ThirdParty/Mono.Cecil.Pdb.dll"
           )
 
           foreach ($file in $required) {
@@ -66,6 +74,7 @@ jobs:
       - name: Build NewMenuSource
         working-directory: client
         run: |
+          node build.cjs ../toolchain
           node package.cjs
 
       - name: Run Layout Tests
