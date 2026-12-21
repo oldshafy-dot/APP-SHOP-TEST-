@@ -55,7 +55,13 @@ jobs:
           New-Item -ItemType Directory -Force -Path test-reports | Out-Null
 
           node --version
-          & "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /version
+          $csc = "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe"
+          if (!(Test-Path $csc)) {
+            throw "C# compiler not found: $csc"
+          }
+          $cscInfo = Get-Item $csc
+          "C# compiler found: $($cscInfo.FullName)"
+          "C# compiler file version: $($cscInfo.VersionInfo.FileVersion)"
 
       - name: Build NewMenuSource
         working-directory: client
