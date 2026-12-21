@@ -33,7 +33,7 @@ jobs:
       - name: Verify Build Dependencies
         run: |
           $required = @(
-            "NewMenuSource/client/vault-build.cjs",
+            "client/vault-build.cjs",
             "NewMenuSource/client/package.cjs",
             "NewMenuSource/client/protect.cjs",
             "NewMenuSource/client/layout.cjs",
