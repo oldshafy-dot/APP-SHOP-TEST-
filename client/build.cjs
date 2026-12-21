@@ -16,7 +16,7 @@ compile('UnityEngine.TextRenderingModule.dll',[path.join(dir,'TextBindings.cs')]
 compile('UnityEngine.IMGUIModule.dll',[path.join(dir,'GuiBindings.cs')],['UnityEngine.CoreModule.dll','UnityEngine.TextRenderingModule.dll']);
 compile('UnityEngine.PhysicsModule.dll',[path.join(dir,'PhysicsBindings.cs')],['UnityEngine.CoreModule.dll']);
 compile('UnityEngine.UnityWebRequestModule.dll',[path.join(dir,'NetworkBindings.cs')],['UnityEngine.CoreModule.dll']);
-const production=['StartupBindings.cs','GameBindings.cs','JsonBindings.cs',...fs.readdirSync(dir).filter(n=>/^Mizze.*\.cs$/.test(n))].map(n=>path.join(dir,n));
+const production=['StartupBindings.cs','GameBindings.cs','JsonBindings.cs',...fs.readdirSync(dir).filter(n=>/^Mizze.*\.cs$/.test(n)&&n!=='MizzeCodepatchReplace.cs'&&n!=='MizzeFileinfoReplace.cs')].map(n=>path.join(dir,n));
 const protectedBuild=require('./protect.cjs').protect(production.filter(p=>fs.existsSync(p)),out);
 compile('Assembly-CSharp.dll',protectedBuild.sources,['UnityEngine.CoreModule.dll','UnityEngine.InputLegacyModule.dll','UnityEngine.AudioModule.dll','UnityEngine.ImageConversionModule.dll','UnityEngine.IMGUIModule.dll','UnityEngine.TextRenderingModule.dll','UnityEngine.PhysicsModule.dll','UnityEngine.UnityWebRequestModule.dll']);
 run(path.join(out,'CompilerHost.exe'),[path.join(out,'Assembly-CSharp.dll'),path.join(out,'IFix.Core.dll'),path.join(out,'upstream.bytes')]);
